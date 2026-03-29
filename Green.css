@@ -1,0 +1,62 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0f8f5;
+}
+
+header {
+    background: green;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    background: #222;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: lightgreen;
+}
+
+section {
+    padding: 30px;
+    text-align: center;
+}
+
+form input, form select {
+    padding: 8px;
+    width: 200px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+ul {
+    list-style: none;
+}
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
